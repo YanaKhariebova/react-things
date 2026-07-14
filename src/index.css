@@ -1,0 +1,81 @@
+:root {
+  font-family: Inter, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #221814;
+  --page-text: #221814;
+  --panel-bg: rgba(255, 255, 255, 0.84);
+  --panel-border: rgba(16, 24, 40, 0.08);
+  --panel-shadow: 0 16px 60px rgba(180, 97, 60, 0.12);
+  --muted-text: #64554c;
+  --label-text: #3f3027;
+  --soft-text: #7a665b;
+  --input-bg: rgba(255, 248, 243, 0.9);
+  --input-border: rgba(63, 48, 39, 0.15);
+  --accent: #b45f3c;
+  --accent-soft: #fff0e7;
+  --accent-soft-text: #8d4c2d;
+  --inverse-bg: #221814;
+  --inverse-text: #fff7f0;
+  --example-bg: linear-gradient(180deg, #fff7f1 0%, #fffdfb 100%);
+  --code-bg: #221814;
+  --code-text: #fff3ea;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  color: var(--page-text);
+  background:
+    radial-gradient(circle at top left, rgba(255, 214, 189, 0.9), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(255, 236, 222, 0.85), transparent 28%),
+    linear-gradient(180deg, #fffaf6 0%, #fff4ec 100%);
+}
+
+body[data-theme="dark"] {
+  --page-text: #f6ede6;
+  --panel-bg: rgba(28, 25, 34, 0.82);
+  --panel-border: rgba(255, 255, 255, 0.08);
+  --panel-shadow: 0 20px 70px rgba(0, 0, 0, 0.28);
+  --muted-text: #c5b7af;
+  --label-text: #f1dfd2;
+  --soft-text: #bca89c;
+  --input-bg: rgba(42, 36, 46, 0.92);
+  --input-border: rgba(255, 255, 255, 0.1);
+  --accent: #ff9e6d;
+  --accent-soft: rgba(255, 158, 109, 0.16);
+  --accent-soft-text: #ffc6aa;
+  --inverse-bg: #ffede1;
+  --inverse-text: #2d1a15;
+  --example-bg: linear-gradient(180deg, rgba(47, 39, 52, 0.96) 0%, rgba(31, 27, 37, 0.96) 100%);
+  --code-bg: #120f17;
+  --code-text: #ffe8dc;
+  background:
+    radial-gradient(circle at top left, rgba(255, 142, 89, 0.16), transparent 32%),
+    radial-gradient(circle at bottom right, rgba(112, 84, 210, 0.18), transparent 26%),
+    linear-gradient(180deg, #18141d 0%, #0f0d14 100%);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}

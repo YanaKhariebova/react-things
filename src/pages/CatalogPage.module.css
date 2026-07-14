@@ -1,0 +1,21 @@
+.section {
+  margin-top: 52px;
+}
+
+.sectionHeading {
+  margin-bottom: 32px;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--accent);
+}
+
+.empty {
+  color: var(--muted-text);
+  padding: 8px 2px 0;
+}

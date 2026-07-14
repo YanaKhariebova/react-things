@@ -1,0 +1,25 @@
+.searchBox {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.label {
+  font-weight: 600;
+  color: var(--label-text);
+}
+
+.input {
+  width: 100%;
+  border: 1px solid var(--input-border);
+  border-radius: 16px;
+  padding: 16px 18px;
+  font: inherit;
+  color: var(--page-text);
+  background: var(--input-bg);
+}
+
+.input:focus {
+  outline: 2px solid rgba(180, 95, 60, 0.28);
+  border-color: var(--accent);
+}

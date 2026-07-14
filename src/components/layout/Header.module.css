@@ -1,0 +1,5 @@
+.siteHeader {
+  display: grid;
+  gap: 24px;
+  margin-bottom: 32px;
+}

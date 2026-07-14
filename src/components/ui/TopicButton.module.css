@@ -1,0 +1,29 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 200px;
+  min-width: 200px;
+  padding: 11px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--input-border);
+  background: var(--inverse-bg);
+  color: var(--inverse-text);
+  text-decoration: none;
+  text-align: center;
+  white-space: nowrap;
+  box-sizing: border-box;
+  transition:
+    transform 160ms ease,
+    border-color 160ms ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+  border-color: var(--accent);
+}
+
+.secondary {
+  background: var(--inverse-bg);
+  color: var(--inverse-text);
+}

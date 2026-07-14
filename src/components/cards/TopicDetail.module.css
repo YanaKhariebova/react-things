@@ -1,0 +1,12 @@
+.topicDetail {
+  display: grid;
+  gap: 20px;
+}
+
+.title {
+  margin: 0;
+  max-width: 14ch;
+  font-size: clamp(1.9rem, 3.6vw, 3.1rem);
+  line-height: 1.05;
+  overflow-wrap: anywhere;
+}
